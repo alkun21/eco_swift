@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2FB9579F2F41C9FD00BFF6A8 /* text_styles.dart in Resources */ = {isa = PBXBuildFile; fileRef = 2FB9579D2F41C9FD00BFF6A8 /* text_styles.dart */; };
+		2FB957A02F41C9FD00BFF6A8 /* colors.dart in Resources */ = {isa = PBXBuildFile; fileRef = 2FB9579C2F41C9FD00BFF6A8 /* colors.dart */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		2FB957722F398D2200BFF6A8 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +32,8 @@
 		2FB957642F398D2100BFF6A8 /* diplom_app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = diplom_app.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2FB957712F398D2200BFF6A8 /* diplom_appTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = diplom_appTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2FB9577B2F398D2200BFF6A8 /* diplom_appUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = diplom_appUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2FB9579C2F41C9FD00BFF6A8 /* colors.dart */ = {isa = PBXFileReference; lastKnownFileType = text; path = colors.dart; sourceTree = "<group>"; };
+		2FB9579D2F41C9FD00BFF6A8 /* text_styles.dart */ = {isa = PBXFileReference; lastKnownFileType = text; path = text_styles.dart; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -43,6 +50,16 @@
 		2FB9577E2F398D2200BFF6A8 /* diplom_appUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = diplom_appUITests;
+			sourceTree = "<group>";
+		};
+		2FB957B12F449F9100BFF6A8 /* images */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = images;
+			sourceTree = "<group>";
+		};
+		2FB957BE2F46F60000BFF6A8 /* backend */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = backend;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +92,9 @@
 		2FB9575B2F398D2100BFF6A8 = {
 			isa = PBXGroup;
 			children = (
+				2FB957BE2F46F60000BFF6A8 /* backend */,
+				2FB957B12F449F9100BFF6A8 /* images */,
+				2FB9579E2F41C9FD00BFF6A8 /* constants */,
 				2FB957662F398D2100BFF6A8 /* diplom_app */,
 				2FB957742F398D2200BFF6A8 /* diplom_appTests */,
 				2FB9577E2F398D2200BFF6A8 /* diplom_appUITests */,
@@ -90,6 +110,15 @@
 				2FB9577B2F398D2200BFF6A8 /* diplom_appUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		2FB9579E2F41C9FD00BFF6A8 /* constants */ = {
+			isa = PBXGroup;
+			children = (
+				2FB9579C2F41C9FD00BFF6A8 /* colors.dart */,
+				2FB9579D2F41C9FD00BFF6A8 /* text_styles.dart */,
+			);
+			path = constants;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -109,6 +138,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				2FB957662F398D2100BFF6A8 /* diplom_app */,
+				2FB957B12F449F9100BFF6A8 /* images */,
 			);
 			name = diplom_app;
 			packageProductDependencies = (
@@ -212,6 +242,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2FB9579F2F41C9FD00BFF6A8 /* text_styles.dart in Resources */,
+				2FB957A02F41C9FD00BFF6A8 /* colors.dart in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -402,9 +434,18 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/backend/venv/lib/python3.9/site-packages/watchfiles",
+					"$(PROJECT_DIR)/backend/venv/lib/python3.9/site-packages/psycopg2/.dylibs",
+					"$(PROJECT_DIR)/backend/venv/lib/python3.9/site-packages/bcrypt",
+					"$(PROJECT_DIR)/backend/venv/lib/python3.9/site-packages/pydantic_core",
+					"$(PROJECT_DIR)/backend/venv/lib/python3.9/site-packages/cryptography/hazmat/bindings",
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "Zhak.diplom-app";
@@ -429,9 +470,18 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/backend/venv/lib/python3.9/site-packages/watchfiles",
+					"$(PROJECT_DIR)/backend/venv/lib/python3.9/site-packages/psycopg2/.dylibs",
+					"$(PROJECT_DIR)/backend/venv/lib/python3.9/site-packages/bcrypt",
+					"$(PROJECT_DIR)/backend/venv/lib/python3.9/site-packages/pydantic_core",
+					"$(PROJECT_DIR)/backend/venv/lib/python3.9/site-packages/cryptography/hazmat/bindings",
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "Zhak.diplom-app";

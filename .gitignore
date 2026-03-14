@@ -1,0 +1,43 @@
+# Секреты и ключи (никогда не коммитить)
+backend/.env
+.env
+*.env.local
+
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Xcode / iOS
+DerivedData/
+*.xcuserstate
+*.xcworkspacedata
+xcuserdata/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Логи и временные файлы
+*.log
+*.tmp
+.cache/

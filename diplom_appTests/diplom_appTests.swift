@@ -2,7 +2,6 @@
 //  diplom_appTests.swift
 //  diplom_appTests
 //
-//  Created by Алуа Жакан on 09.02.2026.
 //
 
 import Testing
